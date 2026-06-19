@@ -1,0 +1,16 @@
+# Ignorar carpetas de datos pesados
+dataset_yolo/
+runs/
+__MACOSX/
+.DS_Store
+
+# Ignorar archivos grandes de pesos de la IA
+*.pt
+*.onnx
+
+# Ignorar imágenes y mapas de entrada/salida
+*.tif
+*.tiff
+*.geojson
+*.shp
+*.zip
